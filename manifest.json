@@ -1,0 +1,14 @@
+{
+  "name": "Last Tab Close Browser",
+  "description": "When the last tab is closed, it closes the browser.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["tabs", "windows"],
+  "action": {
+    "default_icon": "ltcb_extension.png"
+  },
+  "background": {
+	"service_worker": "service-worker.js",
+	"type": "module"
+  }
+}
